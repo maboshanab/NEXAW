@@ -1,10 +1,17 @@
 # NEXAW (Alfa) | نيكساو
 
-![NEXAW (Alfa) — London and Cairo](https://nexawofficial.wordpress.com/wp-content/uploads/2026/12/nexaw-youtube.jpg)
+![NEXAW (Alfa) — London and Cairo](assets/NEXAW-YouTube.jpg)
 
 NEXAW is a research project under development by VISXA, Inc. We study how people read a UK to Egypt transfer quote in English and Arabic. Our examples are simulated. NEXAW does not process money transfers or provide live rates.
 
 [Project updates](https://nexaw.com/) · [Research journal](https://nexawofficial.wordpress.com/) · [About NEXAW](https://nexawofficial.wordpress.com/about-2/)
+
+## Explore NEXAW | اكتشف نيكساو
+
+- [Read a sample quote in both languages](GUIDE.md) · شرح عرض سعر افتراضي
+- [Browse all nine journal articles and two founder essays](RESEARCH.md) · مكتبة الأبحاث
+- [Join the discussion and read the rules](COMMUNITY.md) · إرشادات المشاركة
+- [Find project channels and official artwork](BRAND.md) · الروابط والشعار
 
 ## What does £200 mean?
 
