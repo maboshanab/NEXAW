@@ -2,6 +2,8 @@
 
 [LinkedIn group](https://www.linkedin.com/groups/9205969/) · [Read the sample](GUIDE.md)
 
+[Welcome post in English and Arabic · منشور الترحيب](https://www.linkedin.com/feed/update/urn:li:groupPost:9205969-7540082667720187904) · [Group cover · غلاف المجموعة](assets/NEXAW-LinkedIn-Group.png)
+
 NEXAW (Alfa) is a research project under development by VISXA, Inc. This public group brings together people who send or receive money between the UK and Egypt, designers, translators and researchers.
 
 We use fictional quotes to explore a practical question. Can the sender see the total cost in pounds and the recipient see what would arrive in Egyptian pounds? We also test how to explain fees, exchange rates, expiry times and delivery updates in English and Arabic.
