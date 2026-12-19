@@ -47,6 +47,29 @@ VISXA, Inc. operates NEXAW as a research project under development.
 
 ٥. يُمنع انتحال صفة نيكساو أو شركة VISXA, Inc. أبلغ المشرفين عبر لينكدإن عن أي منشور أو رسالة مريبة دون إعادة نشر بيانات خاصة. قد يحذف المشرفون المحتوى المخالف أو يستبعدون من يخالف هذه القواعد.
 
+## Welcome post · 19 December 2026 | منشور الترحيب
+
+Welcome to NEXAW (Alfa) | أهلًا بكم في نيكساو
+
+If someone says “I’m sending £200 from London to Cairo”, what would you ask first?
+
+A. Does that include the fee?
+B. How much will arrive in Egyptian pounds?
+C. When should it arrive?
+
+Tell us your choice and why, or suggest a better question. At NEXAW, a research project under development by VISXA, Inc., we’re testing how to explain transfer quotes in English and Arabic. We use fictional examples and don’t process transfers. Please keep real receipts and personal details private.
+
+لو حد قال لك «هبعت ٢٠٠ جنيه إسترليني من لندن للقاهرة»، إيه أول سؤال هتسأله؟
+
+أ. المبلغ ده شامل الرسوم؟
+ب. هيوصل كام بالجنيه المصري؟
+ج. الحوالة متوقّع توصل إمتى؟
+
+شاركنا اختيارك والسبب، أو اقترح سؤالًا أوضح. نيكساو مشروع بحثي قيد التطوير تديره شركة VISXA, Inc. نختبر طرق شرح عروض التحويل بالعربية والإنجليزية باستخدام أمثلة افتراضية. لا ننفّذ تحويلات مالية. من فضلك لا تنشر إيصالات حقيقية أو بيانات شخصية.
+
+Try the example | جرّب المثال
+https://nexawofficial.wordpress.com/2026/12/18/nexaw-alfa-uk-egypt-quote-test/
+
 ## A useful way to give feedback | طريقة مقترحة للمشاركة
 
 “I read ‘Amount’ as the total paid. I would change it to ‘Amount converted’ because the fee has already been deducted.”
